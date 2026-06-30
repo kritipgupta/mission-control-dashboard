@@ -1,0 +1,32 @@
+export const ROVERS = [
+  { value: 'curiosity', label: 'Curiosity', cameras: ['FHAZ', 'RHAZ', 'MAST', 'CHEMCAM', 'MAHLI', 'MARDI', 'NAVCAM'] },
+  { value: 'opportunity', label: 'Opportunity', cameras: ['FHAZ', 'RHAZ', 'NAVCAM', 'PANCAM', 'MINITES'] },
+  { value: 'spirit', label: 'Spirit', cameras: ['FHAZ', 'RHAZ', 'NAVCAM', 'PANCAM', 'MINITES'] },
+  { value: 'perseverance', label: 'Perseverance', cameras: ['EDL_RUCAM', 'EDL_DDCAM', 'EDL_PUCAM1', 'EDL_PUCAM2', 'NAVCAM_LEFT', 'NAVCAM_RIGHT', 'MCZ_RIGHT', 'MCZ_LEFT', 'FRONT_HAZCAM_LEFT_A', 'FRONT_HAZCAM_RIGHT_A', 'REAR_HAZCAM_LEFT', 'REAR_HAZCAM_RIGHT', 'SKYCAM', 'SHERLOC_WATSON'] },
+];
+
+export const CAMERA_LABELS = {
+  FHAZ: 'Front Hazard',
+  RHAZ: 'Rear Hazard',
+  MAST: 'Mast',
+  CHEMCAM: 'Chemistry Camera',
+  MAHLI: 'Mars Hand Lens Imager',
+  MARDI: 'Mars Descent Imager',
+  NAVCAM: 'Navigation Camera',
+  PANCAM: 'Panoramic Camera',
+  MINITES: 'Miniature Thermal Emission Spectrometer',
+  EDL_RUCAM: 'Rover Upward Camera',
+  EDL_DDCAM: 'Descent Downward Camera',
+  EDL_PUCAM1: 'Parachute Upward Camera 1',
+  EDL_PUCAM2: 'Parachute Upward Camera 2',
+  NAVCAM_LEFT: 'Navigation Camera Left',
+  NAVCAM_RIGHT: 'Navigation Camera Right',
+  MCZ_RIGHT: 'Mast Camera Zoom Right',
+  MCZ_LEFT: 'Mast Camera Zoom Left',
+  FRONT_HAZCAM_LEFT_A: 'Front Hazard Camera Left A',
+  FRONT_HAZCAM_RIGHT_A: 'Front Hazard Camera Right A',
+  REAR_HAZCAM_LEFT: 'Rear Hazard Camera Left',
+  REAR_HAZCAM_RIGHT: 'Rear Hazard Camera Right',
+  SKYCAM: 'Sky Camera',
+  SHERLOC_WATSON: 'SHERLOC WATSON Camera',
+};
